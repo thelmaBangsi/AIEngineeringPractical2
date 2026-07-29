@@ -70,3 +70,15 @@ Shift Briefing Protocol: All supervisory staff must lead a 10-minute pre-shift a
 Generating Grounded Response...
 [Final RAG Output]:
 All supervisory staff must lead the briefing.
+
+## Example Output & Grounding Test
+
+--- Test Query 1 (Valid Context) ---
+User Query: Who has to lead the briefing?
+Retrieved Context: All supervisory staff must lead a 10-minute pre-shift alignment briefing.
+RAG Output: All supervisory staff must lead the briefing.
+
+--- Test Query 2 (Out-of-Context Query) ---
+User Query: Where is the president?
+Retrieved Context: None matching.
+RAG Output: I cannot answer this question based on the provided context.
